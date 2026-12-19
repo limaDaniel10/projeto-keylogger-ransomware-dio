@@ -1,0 +1,10 @@
+id,hora,dispositivo,processo,tipo
+E01,10:00:00,PC-A,app-1,alerta_de_captura
+E02,10:00:15,PC-A,app-2,conexao_externa
+E03,10:00:20,PC-B,app-1,conexao_externa
+E04,10:01:00,PC-B,app-3,alerta_de_captura
+E05,10:01:38,PC-B,app-3,conexao_externa
+E06,10:02:00,PC-C,app-4,alerta_de_captura
+E07,10:05:00,PC-C,app-4,conexao_externa
+E08,10:06:00,PC-D,app-5,conexao_externa
+E09,10:06:10,PC-D,app-5,alerta_de_captura

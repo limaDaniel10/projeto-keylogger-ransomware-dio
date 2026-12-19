@@ -1,0 +1,6 @@
+Eventos lidos: 9 | Pares para revisar: 1
+E04 -> E05 | intervalo de 38 s
+
+R01 sem alerta pela regra
+R02 revisar
+R03 sem alerta pela regra
